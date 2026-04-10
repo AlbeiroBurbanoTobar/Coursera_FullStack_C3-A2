@@ -1,0 +1,26 @@
+{
+  "name": "curso3_m2",
+  "version": "1.0.0",
+  "description": "Proyecto 2 (modulo 2): Desarrollo del lado servidor con NodeJS, Express y MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "devstart": "nodemon server.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "Albeiro B.",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "mongodb-memory-server": "^10.3.0",
+    "supertest": "^7.1.4",
+    "nodemon": "^3.1.14"
+  }
+}
